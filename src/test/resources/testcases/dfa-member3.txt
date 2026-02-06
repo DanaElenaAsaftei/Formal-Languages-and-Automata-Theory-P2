@@ -1,0 +1,21 @@
+/*
+    Specify a DFA that recognizes the following language over binary strings: 
+    L= { w | w has length at least 3 and its third symbol is a 0 }
+*/
+states = {q1, q2, q3, q4, q5}
+transitions = {
+    (q1, 0, q2),
+    (q1, 1, q2),
+    (q2, 0, q3),
+    (q2, 1, q3),
+    (q3, 0, q4),
+    (q3, 1, q5),
+    (q4, 0, q4),
+    (q4, 1, q4),
+    (q5, 0, q5),
+    (q5, 1, q5)
+}
+ini = q1
+finals = {q4}
+
+/*DANA ELENA ASAFTEI*/

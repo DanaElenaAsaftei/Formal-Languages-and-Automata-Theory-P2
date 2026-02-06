@@ -1,0 +1,18 @@
+/*
+    Specify a DFA that recognizes the following language over binary strings: 
+    L={ w | w begins with a 1 and ends with a 0 } 
+*/
+states = {q0, q1, q2, q3}
+transitions = {
+    (q0, 0, q1), 
+    (q0, 1, q2),
+    (q1, 0, q1),
+    (q1, 1, q1),
+    (q2, 0, q3),
+    (q2, 1, q2),
+    (q3, 0, q3),
+    (q3, 1, q2)
+}
+ini = q0
+finals = {q3}
+/*Write your full name here: Gemma Goitia Gál*/
